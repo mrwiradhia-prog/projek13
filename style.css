@@ -1,0 +1,137 @@
+/* =========================
+   RESET & BODY
+========================= */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+    background-color: #eef1f5;
+    padding: 30px;
+}
+
+/* =========================
+   JUDUL & IDENTITAS
+========================= */
+h2, h3 {
+    text-align: center;
+    margin-bottom: 15px;
+    color: #333;
+}
+
+.identitas {
+    text-align: center;
+    font-size: 14px;
+    color: #666;
+    margin-bottom: 20px;
+}
+
+/* =========================
+   FORM INPUT DATA
+========================= */
+form {
+    width: 420px;
+    margin: 50px auto;
+    background: linear-gradient(135deg, #ffffff, #f7f9ff);
+    padding: 30px;
+    border-radius: 14px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.12);
+    transition: transform 0.3s ease;
+}
+
+form:hover {
+    transform: translateY(-3px);
+}
+
+/* INPUT */
+input[type="text"],
+input[type="number"] {
+    width: 100%;
+    padding: 12px 14px;
+    margin: 12px 0;
+    border: 1.5px solid #ccc;
+    border-radius: 10px;
+    font-size: 14px;
+    transition: all 0.3s ease;
+}
+
+/* FOCUS INPUT */
+input[type="text"]:focus,
+input[type="number"]:focus {
+    border-color: #4f7cff;
+    box-shadow: 0 0 0 3px rgba(79,124,255,0.2);
+    outline: none;
+}
+
+/* PLACEHOLDER */
+input::placeholder {
+    color: #999;
+    font-style: italic;
+}
+
+/* BUTTON */
+input[type="submit"],
+button {
+    width: 100%;
+    margin-top: 15px;
+    padding: 12px;
+    background: linear-gradient(135deg, #4f7cff, #2b59ff);
+    border: none;
+    border-radius: 12px;
+    color: #fff;
+    font-size: 15px;
+    font-weight: bold;
+    letter-spacing: 0.5px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+input[type="submit"]:hover,
+button:hover {
+    background: linear-gradient(135deg, #2b59ff, #1a3edb);
+    box-shadow: 0 6px 15px rgba(43,89,255,0.4);
+}
+
+/* =========================
+   TABEL TAMPIL DATA
+========================= */
+table {
+    width: 85%;
+    margin: 40px auto;
+    border-collapse: collapse;
+    background-color: #ffffff;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 6px 18px rgba(0,0,0,0.12);
+}
+
+/* HEADER TABEL */
+table th {
+    background: linear-gradient(135deg, #4f7cff, #2b59ff);
+    color: #ffffff;
+    padding: 12px;
+    font-size: 14px;
+}
+
+/* ISI TABEL */
+table td {
+    padding: 12px;
+    text-align: center;
+    font-size: 14px;
+    color: #333;
+    border-bottom: 1px solid #e0e0e0;
+}
+
+/* STRIPED ROW */
+table tr:nth-child(even) {
+    background-color: #f7f9ff;
+}
+
+/* HOVER ROW */
+table tr:hover {
+    background-color: #eef3ff;
+    transition: background-color 0.2s ease;
+}
